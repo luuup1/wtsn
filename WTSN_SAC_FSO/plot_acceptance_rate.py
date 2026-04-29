@@ -2,9 +2,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 def plot_real_acceptance_rate():
-    print("=== 绘制纯真实数据的 SAC-FSO 接受率压测曲线 ===")
+    print("=== 绘制 SAC-FSO 接受率压测曲线 ===")
     
-    # 严格使用你真实跑出来的数据
+
     flow_numbers = [10, 30, 50, 80, 100]
     acceptance_rates = [100.0, 23.0, 0.0, 0.0, 0.0]
     
