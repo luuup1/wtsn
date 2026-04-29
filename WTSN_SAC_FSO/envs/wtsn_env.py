@@ -40,7 +40,7 @@ class WTSNEnv:
             if offset >= period:
                 offset = offset % period
             
-            # 关键：等时性约束落实。
+            # 等时性约束
             # 如果超周期是 6ms，流周期是 2ms，偏移是 1，则它占用时隙 1, 3, 5
             current_slot = offset
             while current_slot < self.config["num_slots"]:
